@@ -24,7 +24,7 @@ function LoadingIndicator() {
 }
 
 // Componentes de navegación y estructura - siempre cargar de forma estática
-import Navbar from './components/Navigation/Navbar';
+import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
 import { useAuth } from './context/AuthContext';
 
@@ -210,7 +210,7 @@ function AppContent() {
 
   return (
     <>
-      <Navbar />
+      <Header />
       
       <main className="flex-grow">
         <Routes>
